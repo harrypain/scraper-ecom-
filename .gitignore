@@ -1,0 +1,9 @@
+node_modules/
+.env
+output/
+*.log
+.DS_Store
+downloads/
+temp/
+cookies/
+screenshots/

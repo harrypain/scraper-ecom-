@@ -1,0 +1,31 @@
+{
+  "name": "mahjong-video-scraper",
+  "version": "1.0.0",
+  "description": "Multi-platform video scraper for mahjong content",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node src/test-scraper.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.2",
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^16.3.1",
+    "playwright": "^1.40.1",
+    "googleapis": "^128.0.0"
+  },
+  "devDependencies": {},
+  "keywords": [
+    "scraper",
+    "video",
+    "mahjong",
+    "tiktok",
+    "youtube",
+    "instagram",
+    "pinterest",
+    "douyin"
+  ],
+  "author": "",
+  "license": "MIT"
+}
