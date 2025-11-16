@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "start": "node src/index.js",
-    "test": "node src/test-scraper.js"
+    "test": "node src/test-scraper.js",
+    "download": "node src/scrape-and-download.js"
   },
   "dependencies": {
     "axios": "^1.6.2",
